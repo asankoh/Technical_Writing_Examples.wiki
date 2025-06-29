@@ -5,11 +5,14 @@
 
 
 
-## What is a SFTP Server
+## What is an SFTP Server
 
 An SFTP Server is a file transfer protocol that allows users to securely access, transfer and manage files over a network. The SFTP extension in VS Code offers multiple benefits as it can enhance your overall development workflow by creating a secure way to synchronize code, edit files on remote servers and encrypt file transfers, ensuring protection from interception.
 
-After reading this document, you will be able to configure your SFTP Extension server in VS Code, allowing yourself to efficiently enhance your functionality in development.
+After reading this document, you will be able to configure the SFTP Extension server in VS Code, allowing yourself to efficiently enhance your functionality in development.
+
+
+### Prerequisites
 
 In order to accomplish this procedure you must have the following:
 
@@ -17,22 +20,21 @@ In order to accomplish this procedure you must have the following:
 * Visual Studio Code Installed
 
 ## Configuring Your SFTP Server
-NOTE: Make sure you are in the main folder and not a sub folder before starting this process.
+⚠️**NOTE**: Make sure you are in the **main folder** and not a sub folder before starting this process.
 
-1. Open the Extensions Tab and Type "SFTP" in the Search Bar.
-2. Download the following extension shown in the picture. (created by Natizyskunk)
+1. Open the ** Extensions Tab** in VS Code and Type "**SFTP**" in the Search Bar.
+2. Download the following extension shown in the picture. (created by **Natizyskunk**)
 
 ###### _Figure 1: Natizyskunk SFTP Extension_
 ![VSCode Image SFTP](https://github.com/user-attachments/assets/d8c8c2e0-ede4-4680-9c7c-61cad8702bf1)
 
-3. Exit out the Extension Tab & Hold down Command+Shift+P (Mac) or Ctrl+Shift+P (Windows/Linux)  to open the option menu at the top.
-4. Type in SFTP.
-5. You should see the following option: SFTP: Config. Select that Option.
+3. Exit out the Extension Tab & Press **Command+Shift+P (Mac)** or **Ctrl+Shift+P (Windows/Linux)** to open the option menu at the top.
+4. Type in **SFTP** and you should see the following option: ** SFTP: Config**. Select that Option.
 
 ###### _Figure 2: SFTP: Config Option_
 ![VSCode Image SFTP 2](https://github.com/user-attachments/assets/4223b7d9-87df-473b-abf7-603a37554e31)
 
-6. Once you select the SFTP: Config option, you will see a new folder in your folder system: .vscode containing a sftp.json file. You will modify this file in the following ways: 
+6. Once you select the SFTP: Config option, you will see a new folder in your folder system: **.vscode** containing a **sftp.json file**. You will modify this file in the following ways: 
 
 ###### _Figure 3: Default SFTP.json File_
 ![VSCode Image SFTP 4](https://github.com/user-attachments/assets/e57d2c68-9026-40f3-aa0d-ffe5f107141e)
@@ -42,9 +44,9 @@ NOTE: Make sure you are in the main folder and not a sub folder before starting 
 - **Protocol**: Keep as "SFTP" unless prompted otherwise
 - **Port**: 22 for SFTP Port Number
 - **Username**: Input your username for the SFTP server
-- **Password**: Enter your password here(optional unless prompted otherwise) Not recommended for security reasons. If password is needed do the following:
+- **Password**: Enter your password here(optional unless prompted otherwise) 
+⚠️ **Note**: Passwords are not recommended. Consider using SSH key authentication for better security. If password is needed do the following:
 - After the comma at the end of the username line, hit return and add the following field. 
-**Note**: remember to add the comma at the end of the line of this code will not work.
 
 - **RemotePath**: Input the path on the remote server where your project files will be synced.
 - The rest of the options will stay the same.
