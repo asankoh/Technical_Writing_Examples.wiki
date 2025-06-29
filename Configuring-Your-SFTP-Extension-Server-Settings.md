@@ -1,49 +1,78 @@
 # Table of Contents
-1. [My Topic Title](#heading-1)
-2. [My Topic Title](#heading-2)
-3. [My Topic Title](#heading-3)
+1. [What is a SFTP Server](#What-is-a-SFTP-Server)
+2. [Configuring Your SFTP Server](#Configuring-Your-SFTP-Server)
+3. [Conclusion](#Conclusion)
 
 
 
-# Heading 1
+## What is a SFTP Server
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+An SFTP Server is a file transfer protocol that allows users to securely access, transfer and manage files over a network. The SFTP extension in VS Code offers multiple benefits as it can enhance your overall development workflow by creating a secure way to synchronize code, edit files on remote servers and encrypt file transfers, ensuring protection from interception.
 
-<div align="left">
-<a href="https://www.youtube.com/watch?v=d7b-cpSpS9A">
-     <img src="www.youtube.com/vi/v-d7b-cpSpS9A/o.jpg" style="width=100%;">
-</a>
-</div>
+After reading this document, you will be able to configure your SFTP Extension server in VS Code, allowing yourself to efficiently enhance your functionality in development.
 
+In order to accomplish this procedure you must have the following:
 
+* A stable internet connection
+* Visual Studio Code Installed
 
-## Heading 2
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-[abdulsankoh8dbz@gmail.com](mailto:abdulsankoh8dbz@gmail.com)
-
-### Heading 3
+## Configuring Your SFTP Server
 NOTE: Make sure you are in the main folder and not a sub folder before starting this process.
 
-1. Hold down Command+Shift+P to open the option menu at the top.
-2. Type in SFTP.
-3. You should see the following option: SFTP: Config. If you do not see this option, please download the extension before proceeding.
-4. Once you select the SFTP: Config option, you will see a new folder in your folder system: .vscode containing a sftp.json file. You will modify this file in the following ways: 
-- name: You can name this whatever you would like since we will only have one connection to the server. If you have multiple connections to the server, the name would be more important.  For example, I will name it N220 Server.
-- host: in-info-web4.informatics.iupui.edu
-- protocol: 22 (no change)
-- username: use your IU username here. For example, if your email is hsmith@iupui.edu, your username will be hsmith.
-- After the comma at the end of the username line, hit return and add the following field. NOTE: make sure you replace the red text with your actual password associated with your iupui account. 
-"password": "Enter your password here",
+1. Open the Extensions Tab and Type "SFTP" in the Search Bar.
+2. Download the following extension shown in the picture. (created by Natizyskunk)
+
+###### _Figure 1: Natizyskunk SFTP Extension_
+![VSCode Image SFTP](https://github.com/user-attachments/assets/d8c8c2e0-ede4-4680-9c7c-61cad8702bf1)
+
+3. Exit out the Extension Tab & Hold down Command+Shift+P (Mac) or Ctrl+Shift+P (Windows/Linux)  to open the option menu at the top.
+4. Type in SFTP.
+5. You should see the following option: SFTP: Config. Select that Option.
+
+###### _Figure 2: SFTP: Config Option_
+![VSCode Image SFTP 2](https://github.com/user-attachments/assets/4223b7d9-87df-473b-abf7-603a37554e31)
+
+6. Once you select the SFTP: Config option, you will see a new folder in your folder system: .vscode containing a sftp.json file. You will modify this file in the following ways: 
+
+###### _Figure 3: Default SFTP.json File_
+![VSCode Image SFTP 4](https://github.com/user-attachments/assets/e57d2c68-9026-40f3-aa0d-ffe5f107141e)
+
+- **Name**: Input whatever name you want for your server connection
+- **Host**: The hostname or IP address of your SFTP server (e.g. : localhost)
+- **Protocol**: Keep as "SFTP" unless prompted otherwise
+- **Port**: 22 for SFTP Port Number
+- **Username**: Input your username for the SFTP server
+- **Password**: Enter your password here(optional unless prompted otherwise) Not recommended for security reasons. If password is needed do the following:
+- After the comma at the end of the username line, hit return and add the following field. 
 **Note**: remember to add the comma at the end of the line of this code will not work.
-- remotePath: "/home/students/username/public_html/N220"
-Note: Replace the red text with your username.
+
+- **RemotePath**: Input the path on the remote server where your project files will be synced.
 - The rest of the options will stay the same.
-- Add the following field with at least the files below. You can add more to this list as you get comfortable with coding and knowing what files are unnecessary to upload. 
-5. Save your file.
 
+7. Save your file.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+## Example: SFTP Configuration for Indiana University Accounts: 
 
+<pre>{ 
+"name": "Web Class Server", 
+"host": "in-info-web4.informatics.iui.edu",
+"protocol": "sftp", 
+"port": 22, 
+"username": "IU_Username", "password": "IU_Password", 
+"remotePath": "/home/IU_Username/public_html", 
+"uploadOnSave": false, 
+"useTempFile": false, 
+"openSsh": false, 
+"ignore": [".vscode", "node_modules", ".git", "package.json", "package-lock.json"] 
+} 
+</pre>
+
+###### _Figure 4: IU Indianapolis SFTP Configuration Example_
+![VSCode Image SFTP 3](https://github.com/user-attachments/assets/eb45eaf8-8d30-4532-beb2-0c4336239b09)
+
+## Conclusion
+
+By following the steps provided in this document, you have successfully installed the SFTP Extension in VS Code and configured a secure server connection. With this extension applied, it will allow you to securely transfer files and work directly on remote servers, allowing you to enhance your web development workflow. 
+
+If you need additional configuration options, refer to the [official SFTP extension documentation](https://marketplace.visualstudio.com/items?itemName=natizyskunk.sftp).
 
