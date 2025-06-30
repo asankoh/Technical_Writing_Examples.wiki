@@ -9,7 +9,7 @@
 
 5. [Conclusion](#Conclusion)
 
-# Using Visual Studio Code Extensions
+## Using Visual Studio Code Extensions
 
 In this topic, you will learn about the importance of extensions and how to utilize them in Visual Studio Code. Extensions are add-ons to a piece of software that enhances the functionality of Visual Studio Code, allowing users to add support for new languages, debuggers, tools and customizations. 
 
