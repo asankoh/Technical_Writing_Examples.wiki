@@ -39,9 +39,14 @@ Once the extension is installed, you are at a great position to enhance your dev
 
 ### Example: Using Live Server
 
-1. 
-2.
-3. 
+1. Open a **HTML File** in Visual Studio Code.
+2. Right Click on the** HTML File** and Select **"Open with Live Server"**.
+3. The contents of your **HTML File** in now display on your default web browser.
+4. Open the **Command Palette** and Type: **"Live Server: Stop Live Server"** to stop server. 
+
+
+![Live Server GIF](https://github.com/user-attachments/assets/1581b20e-0124-4391-a293-580b1e287137)
+
 
 ## How to Manage Extensions in Visual Studio Code
 
@@ -55,13 +60,19 @@ Once you have installed the extensions you wanted, it is important to learn how 
 
 | Options | Description |
 --- | ---
-|Disable|Turns off the extension|
-|Enable|Activates the extension|
+|Disable|Turns off the extension without uninstalling it|
+|Enable|Reactivates a previously disabled extension|
 |Uninstall|Removes the extension from VS Code|
-|Extension Settings|Opens Advanced Settings for the specific extension|
+|Extension Settings|Opens advanced configuration options for the selected extension.|
+
+4. With this options, choose when if most applicable in your scenario. 
 
 
+![Live_Server_VSCODE IMAGE](https://github.com/user-attachments/assets/190ccd1e-d1b2-45b9-a418-396e05ef3760)
 
 
+## Conclusion
 
+By following the steps provided in this document, you have successfully installed and utilized the Live Server Extension in VS Code. With this extension, you will be able to   preview HTML pages in your default browser, allowing for enhance workflow for future development. 
 
+If you need additional information on Live Server, refer to the [Live Server Overview](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer&ssr=false#overview)
