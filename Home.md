@@ -4,7 +4,7 @@ Here, you'll find examples of my technical writing projects that showcase my abi
 
 # Table of Contents
 
-1. [How to Install and Utilize Extensions in Visual Studio Code ✅](#how-to-install-and-utilize-extensions-in-visual-studio-code-✅)
+1. [How to Install and Utilize Extensions in Visual Studio Code ✅](#How-to-Install-and-Utilize-Extensions-in-Visual-Studio-Code-✅)
 
 2. [Configuring Your SFTP Extension Server Settings ✅](#configuring-your-sftp-extension-server-settings-✅)
 
