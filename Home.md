@@ -1,12 +1,13 @@
 Hi! My name is Abdul Sankoh and and welcome to my Technical Writing Portfolio! 
 
-Here, you'll find examples of my technical writing projects that showcase my ability to create clear, concise and structured documentation -- designed to enhance user understanding and streamline communication. 
+Here, you'll find examples of my technical writing projects that showcase my ability to create clear, concise and structured documentation—designed to enhance user understanding and streamline communication. 
 
-# Table of Contents 
+# Table of Contents
 
-1. [How to Install and Utilize Extensions in Visual Studio Code](#How-to-Install-and-Utilize-Extensions-in-Visual-Studio-Code)
+1. [How to Install and Utilize Extensions in Visual Studio Code](#how-to-install-and-utilize-extensions-in-visual-studio-code)
 
-2. [Configuring Your SFTP Extension Server Settings](#Configuring-Your-SFTP-Extension-Server-Settings)
+2. [Configuring Your SFTP Extension Server Settings](#configuring-your-sftp-extension-server-settings)
+
 
 
 
