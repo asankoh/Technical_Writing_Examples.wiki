@@ -18,6 +18,10 @@ This installs package.json into the folder.
 Next, you'll need to install the node-sass package in your project folder
 
 <pre> npm install node-sass --save-dev </pre>
+
+⚠️NOTE: If you receive an error saying that `sass` is not recognized or installed, you may need to install it manually. Run the following command in your terminal:
+
+<pre> npm install sass --save-dev </pre>
  
 ## Add a Compile Script to Package.json
 
