@@ -8,6 +8,8 @@ Here, you'll find examples of my technical writing projects that showcase my abi
 
 2. [Configuring Your SFTP Extension Server Settings ✅](configuring-your-sftp-extension-server-settings-✅)
 
+3. [Install Node-Sass & Compile](install-node-sass-&-compile)
+
 
 
 
